@@ -6,6 +6,7 @@ import HomePage from './pages/HomePage.jsx'
 import ListePokemonPage from './pages/ListePokemonPage.jsx'
 import RandomPokemonPage from './pages/RandomPokemonPage.jsx'
 import PokemonSeulPage from './pages/PokemonSeulPage.jsx'
+import FightPage from './pages/FightPage.jsx'
 
 
 let router = createBrowserRouter( [
@@ -28,12 +29,15 @@ let router = createBrowserRouter( [
   {
     path: "/pokemonSeul/:info",
     Component: PokemonSeulPage
+  },
+
+  {
+    path: "/combattre/:type",
+    Component: FightPage
   }
 ]
 
 )
 createRoot(document.getElementById('root')).render(
-  <StrictMode>
     <RouterProvider router={router} />
-  </StrictMode>,
 )

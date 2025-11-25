@@ -1,4 +1,5 @@
 import React from 'react'
+import { Link } from 'react-router-dom';
 function Pokemon({pokemon}) {
   return (
     <section style={card}>
@@ -7,7 +8,9 @@ function Pokemon({pokemon}) {
         ) : (
             <div>
                 <article key={pokemon.id}>
-                    <p>Nom : {pokemon.name}</p>
+                <Link to={`/pokemonSeul/${pokemon.name}`}>
+                <p>{pokemon.name}</p>
+                </Link>
                     <img style={image} src={pokemon.image} alt="" />
                 </article>
             </div>

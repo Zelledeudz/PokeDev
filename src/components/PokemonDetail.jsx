@@ -1,6 +1,6 @@
 import React from 'react';
 
-function PokemonDetail({ pokemon }) {
+function PokemonDetail({pokemon}) {
   return (
     <section style={container}>
       {pokemon === null ? (
@@ -8,7 +8,7 @@ function PokemonDetail({ pokemon }) {
       ) : (
         <div style={card}>
           <p style={nameStyle}>{pokemon.name}</p>
-          <div style={typesContainer}>
+          <div key={pokemon.id} style={typesContainer}>
             {pokemon.apiTypes.map((type, index) => (
               <span key={index} style={typeBadge}>
                 {type.name}
